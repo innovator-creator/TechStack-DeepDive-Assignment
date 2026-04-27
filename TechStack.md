@@ -1,6 +1,6 @@
 # 🛠️ Tech Stack — A Deep Dive
 
-> *A comprehensive guide for engineering students on understanding, choosing, and mastering tech stacks.*
+> *This is my comprehensive answer on understanding, choosing, and mastering tech stacks.*
 
 ---
 
@@ -438,4 +438,4 @@ No managing servers — functions run on demand:
 ---
 
 *Written as part of an Engineering Cohort deep-dive assignment.*
-*Author: [Your Name] | Date: April 2026*
+*Author: JOHN MARK. | Date: April 27th 2026*
